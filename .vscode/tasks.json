@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "mesomian: typecheck",
+      "type": "shell",
+      "command": "npm run typecheck",
+      "problemMatcher": ["$tsc"],
+      "group": "build",
+      "detail": "Run TypeScript strict typecheck (tsc --noEmit)"
+    },
+    {
+      "label": "mesomian: lint",
+      "type": "shell",
+      "command": "npm run lint",
+      "problemMatcher": ["$eslint"],
+      "group": "test",
+      "detail": "Run ESLint with jsx-a11y rules"
+    },
+    {
+      "label": "mesomian: test",
+      "type": "shell",
+      "command": "npm test",
+      "problemMatcher": [],
+      "group": "test",
+      "detail": "Run Jest unit + accessibility tests (jest-axe)"
+    },
+    {
+      "label": "mesomian: e2e",
+      "type": "shell",
+      "command": "npm run e2e",
+      "problemMatcher": [],
+      "group": "test",
+      "detail": "Run Playwright cross-browser E2E tests"
+    },
+    {
+      "label": "mesomian: all CI",
+      "type": "shell",
+      "command": "./scripts/local-ci.ps1",
+      "problemMatcher": [],
+      "group": "build",
+      "detail": "Run typecheck → lint → test → e2e sequentially"
+    }
+  ]
+}
