@@ -4,6 +4,7 @@
   "description": "Customisable, accessible React design system",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
+  "type": "module",
   "types": "dist/index.d.ts",
   "files": [
     "dist",
